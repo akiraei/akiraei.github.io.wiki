@@ -1,0 +1,1 @@
+BroadcastChannel은 자기 윈도우에서 postMessage한 것은 onmessage 되지 않는다. 낄길
